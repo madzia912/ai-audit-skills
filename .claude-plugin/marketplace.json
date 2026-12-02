@@ -1,0 +1,19 @@
+{
+  "name": "magdalena-furman",
+  "description": "Engineering and security skills for AI-built applications.",
+  "owner": {
+    "name": "Magdalena Furman"
+  },
+  "plugins": [
+    {
+      "name": "ai-audit",
+      "source": "./plugins/ai-audit",
+      "description": "Four audit skills for AI-built applications: security, infrastructure, scalability and architecture. Quick, read-only scans that explain the results in plain language.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Magdalena Furman"
+      },
+      "homepage": "https://magdalenafurman.com"
+    }
+  ]
+}

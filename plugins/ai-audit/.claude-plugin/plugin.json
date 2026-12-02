@@ -1,0 +1,13 @@
+{
+  "name": "ai-audit",
+  "description": "Four audit skills for AI-built applications: security, infrastructure, scalability and architecture. Quick, read-only scans that explain the results in plain language.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Magdalena Furman",
+    "url": "https://magdalenafurman.com"
+  },
+  "homepage": "https://magdalenafurman.com",
+  "repository": "https://github.com/madzia912/ai-audit-skills",
+  "license": "Apache-2.0",
+  "keywords": ["security", "audit", "infrastructure", "scalability", "architecture", "ai-built"]
+}
